@@ -8,3 +8,6 @@ The lessons are as per below.
 2. SQL lesson02 is in the lesson02 directory. It covers creation of one or more tables and using inner join to extract data.
 3. HSC style and past HSC questions are under HSC_Type_SQL_Qs.
 
+NOTE: 2026 HSC questions still to be uploaded.
+Any volunteers?
+
