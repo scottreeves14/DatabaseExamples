@@ -11,3 +11,5 @@ The lessons are as per below.
 NOTE: 2026 HSC questions still to be uploaded.
 Any volunteers?
 
+Use GitHub to keep all files in sync if you fork this repository.
+
